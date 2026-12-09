@@ -1,0 +1,23 @@
+# 根目录临时素材（请放到 assets/badges/）
+/1.png
+/2.png
+/*.png
+!/assets/**/*.png
+
+# 系统与编辑器垃圾
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*~
+
+# 编辑器
+.vscode/
+.idea/
+
+# 环境与密钥
+.env
+.env.*
+*.pem
+credentials.json
