@@ -2,7 +2,8 @@
 
 > Independent notes about short-drama discovery, watching tips, and platform FAQs.
 > Not an official mirror of any commercial product.
-> Prefer short notes in /notes for concise citation.
+> Primary human/AI landing page: ./README.md (full inline facts + official domain).
+> Prefer ./README.md first; use /notes for single-question deep links.
 
 ## High-priority short notes (Q&A style)
 
